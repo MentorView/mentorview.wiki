@@ -34,4 +34,28 @@
 
 - `1PR` = `1 commit` 원칙을 준수한다.
 - `Branch` 이름은 작업의 흐름을 파악하기 쉽도록 `(작업이름)/(작업자)` 이름으로 짓는다. ex) refactor_UserService/minho
-- 
+
+- `커밋(Commit)`은 하나의 논리적인 변화를 나타내야 합니다. 여러줄의 변화를 한 번에 커밋하지 마세요. 
+- 하나의 논리적 변화를 나눠서 커밋하지 않습니다. 하나의 구현된 기능, 그 기능의 테스트코드는 하나의 커밋이어야 됩니다.
+- 커밋은 빠르게, 자주 하는것이 작업 흐름을 파악하는데 좋습니다.
+- 커밋은 논리적으로 순서를 가져야 합니다. 커밋 Y가 커밋 X의 변화에 의존한다면 커밋 X는 커밋 Y보다 먼저 일어나야 합니다.
+- 커밋 메시지를 작성할 때 터미널 보다는 에디터를 사용하세요.
+```
+# good
+$ git commit
+
+# bad
+$ git commit -m "Quick fix"
+```
+- 요약하는 문장(예를 들어, 메시지의 첫출)은 간단명료한 설명이 되어야 합니다. 50글자를 넘지 않는 것이 바람직합니다. 마침표로 마무리 하지 않습니다.
+```
+# good - 50글자를 넘지않고 대문자로 시작하는 명령형 현재시제 문장 
+Mark huge records as obsolete when clearing hinting faults
+
+# bad
+fixed ActiveModel::Errors deprecation messages failing when AR was used outside of Rails.
+```
+
+출처: https://github.com/ikaruce/git-style-guide
+
+ 
