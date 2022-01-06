@@ -32,8 +32,51 @@
 
 ## Git(깃)으로 협업하기
 
-- `1PR` = `1 commit` 원칙을 준수한다.
-- `Branch` 이름은 작업의 흐름을 파악하기 쉽도록 `(작업이름)/(작업자)` 이름으로 짓는다. ex) refactor_UserService/minho
+### 원격 저장소를 가져와서 시작하기
+
+```
+git clone <원격 저장소 주소>
+
+# 예) git clone https://github.com/bloomspes/mentorview.git
+```
+
+### 원격 저장소 목록 확인
+```
+git remote
+```
+
+### 원격 저장소 정보 자세히 보기
+```
+git remote -v
+```
+
+### upstream 원격 저장소 추가
+```
+git remote add upstream <PR을 보낼 원격 repository 주소>
+
+git fetch upstream
+```
+
+### Pull Request를 통한 협업 시작하기
+![](https://github.com/bloomspes/git-training/blob/main/images/triangular-workflows.png?raw=true)
+- upstream - PR을 보내고 싶은 repository(우리 팀 repository)
+- origin - upstream에서 내 계정으로 fork한 repository
+
+
+```
+git clone <내 계정에 fork된 repository 주소>
+
+git remote add upstream <PR을 보낼 원격 repository 주소>
+```
+
+### 작업 브랜치 만들기
+```
+git switch -c <브랜치 이름> upstream/main
+```
+
+### Git Style Guide 숙지
+
+필독: https://github.com/ikaruce/git-style-guide
 
 - `커밋(Commit)`은 하나의 논리적인 변화를 나타내야 합니다. 여러줄의 변화를 한 번에 커밋하지 마세요. 
 - 하나의 논리적 변화를 나눠서 커밋하지 않습니다. 하나의 구현된 기능, 그 기능의 테스트코드는 하나의 커밋이어야 됩니다.
@@ -56,6 +99,11 @@ Mark huge records as obsolete when clearing hinting faults
 fixed ActiveModel::Errors deprecation messages failing when AR was used outside of Rails.
 ```
 
-출처: https://github.com/ikaruce/git-style-guide
+### 협업 가이드
+- `1PR` = `1 commit` 원칙을 준수한다.
+- `Branch` 이름은 작업의 흐름을 파악하기 쉽도록 `(작업이름)/(작업자)` 이름으로 짓는다. ex) login-OAuth-apply/minho
+- Pull Request Merge는 2명 이상의 멤버의 apply를 받아야 머지 승인이 가능합니다.
+
+
 
  
