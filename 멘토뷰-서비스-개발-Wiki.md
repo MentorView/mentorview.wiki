@@ -109,4 +109,4 @@ fixed ActiveModel::Errors deprecation messages failing when AR was used outside 
 ## 멘토뷰 서비스 도메인
 - `회원(User)` : 멘토뷰 서비스를 이용하는 사용자와 관련된 것들
 - `비밀 답변(TotalAnswer)`: 4가지 질문에 대한 멘토의 전체 답변과 관련된 것들
-- `신청(Subscribe)`: 멘토 신청, 멘토링 신청과 관련된 것들
+- `등록(Register)`: 멘토 신청, 멘토링 신청, 회원 가입 신청과 관련된 것들
